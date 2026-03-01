@@ -12,12 +12,40 @@ pipx install kde-shortcuts
 
 
 ## Usage
-`kde-shortcuts list`
+List shortcuts: `kde-shortcuts list`
 
-List shortcuts .desktop files `kde-shortcuts list --desktop`
+List shortcuts .desktop files: `kde-shortcuts list --desktop`
 
-`kde-shortcuts add`
+Add a shortcut: `kde-shortcuts add`
+
+List shortcuts: kde-shortcuts list
+
+List .desktop shortcuts: kde-shortcuts list --desktop
+
+Search shortcuts: kde-shortcuts list --search maximize
+
+Filter by group: kde-shortcuts list --group kwin
+
+Include unbound shortcuts: kde-shortcuts list --all
+
+List groups: kde-shortcuts groups
+
+Show a shortcut: kde-shortcuts show -g kwin -k "Window Maximize"
+
+Grab a shortcut: kde-shortcuts grab
+
+Add a shortcut: kde-shortcuts add -c "flameshot gui" -d "Screenshot"
+
+Add with specific binding: kde-shortcuts add -c "raise-claude.sh" -d "Raise Claude" -s "Meta+C"
+
+Change a shortcut: kde-shortcuts set -k "previous activity" -s "Meta+Shift+A"
+
+Change with grabber: kde-shortcuts set -k "Window Maximize"
+
+Remove a shortcut: kde-shortcuts remove -g kwin -k "Window Maximize"
 
 ## About
-I am @readwithai. I make tools for reading with and without AI and agency.
+I am @readwithai. I make tools for reading with and without AI and agency as well as a stream of day to day tools.
+
+If you like tools like this, you might like to [follow me on github](https://github.com/talwrii)
 
