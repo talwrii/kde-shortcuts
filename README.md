@@ -1,15 +1,20 @@
 # kde-shortcuts
 Command-line tool to list and create kde-shortcuts
 
+This is unreviewed AI-generated code.
+
 ## Motivation
 I don't like GUIs you have to continually search and click. I want to use KDE because I like being *able* to be lazy when I want to and sometimes tiling window managers like i3 are too much work.
 
 I am therefore creating a command-line tool to make it easier to list, search, delete and create new shortcuts for kde.
 
-
 ## Installation
+```
 pipx install kde-shortcuts
+```
 
+## Alternatives and prior work
+Many tiling window managers make it very easy to define keys (such as i3wm or awesome) in their config files. Emacs allows you to query keybindings programmatically.
 
 ## Usage
 List shortcuts: `kde-shortcuts list`
