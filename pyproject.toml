@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kde-shortcuts"
+version = "0.1.0"
+description = "Command-line tool to list, search, add and remove KDE keyboard shortcuts"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [
+    { name = "readwithai" },
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Desktop Environment :: K Desktop Environment (KDE)",
+]
+dependencies = [
+    "click>=8.0",
+]
+
+[project.scripts]
+kde-shortcuts = "kde_shortcuts.main:main"
+
+[project.urls]
+Homepage = "https://github.com/readwithai/kde-shortcuts"
